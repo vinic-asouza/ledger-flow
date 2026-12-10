@@ -16,7 +16,7 @@ Se a mensagem do usuário for (ou equivaler a) uma destas frases, **não** inici
 | Projeto novo | `Inicie um novo projeto chamado X utilizando as instruções do ledger flow (https://github.com/vinic-asouza/ledger-flow)` |
 | Projeto existente | `Aplique a metodologia do ledger flow (https://github.com/vinic-asouza/ledger-flow) no projeto X` |
 
-`X` é o nome do produto; no existente, também pasta local ou repositório GitHub. Antes de criar qualquer coisa, leia o Ledger Flow nessa URL no commit da versão a pinar em `ledger_flow_version`. Siga as regras, a ordem e a seção “Aplicar os arquivos” de `bootstrap.md`.
+`X` é o nome do produto; no existente, também pasta local ou repositório GitHub. Antes de criar qualquer coisa: leia o Ledger Flow nessa URL no commit da versão a pinar em `ledger_flow_version`; rode o **pré-voo** de `bootstrap.md` (MCP Linear + time com os seis status; Git local + auth GitHub — não existe “MCP do Git”). Se um gate falhar, oriente no chat e pause. Só então siga a ordem e “Aplicar os arquivos”.
 
 ## Fonte de verdade
 

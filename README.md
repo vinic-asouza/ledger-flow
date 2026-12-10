@@ -39,9 +39,12 @@ ledger-flow/
 
 ## Pré-requisitos
 
-- Linear com o MCP configurado no Cursor, e um time com os status `Backlog, Todo, In Progress, Review, Document, Done`.
-- Integração GitHub ↔ Linear (necessária para o §15.6).
-- Cursor com Project Rules em `.cursor/rules/`.
+O bootstrap checa isso no **pré-voo** (`bootstrap.md`) e pausa com orientação se faltar algo:
+
+- Conta Linear + MCP Linear conectado no Cursor; time com os status `Backlog, Todo, In Progress, Review, Document, Done` (nomes exatos). O MCP **não** cria time nem status — isso é na UI do Linear.
+- Git local + autenticação GitHub (`gh` e/ou MCP Github com escrita) para criar/enviar o repositório. Não há “MCP do Git”.
+- Integração GitHub ↔ Linear no workspace (necessária para o §15.6; o bootstrap registra se faltar).
+- Cursor com Project Rules em `.cursor/rules/` (instalados na adoção).
 
 ## Como adotar
 
@@ -52,7 +55,7 @@ No chat do Cursor, use uma destas frases (`X` = nome do produto; no existente, t
 - Projeto novo: `Inicie um novo projeto chamado X utilizando as instruções do ledger flow (https://github.com/vinic-asouza/ledger-flow)`
 - Projeto existente: `Aplique a metodologia do ledger flow (https://github.com/vinic-asouza/ledger-flow) no projeto X`
 
-O agente lê o método, configura Linear e Git conforme o caso, aplica os arquivos e responde no chat. Não abre Issue e não inventa produto.
+O agente lê o método, roda o pré-voo (Linear + Git/GitHub), configura Linear e Git conforme o caso, aplica os arquivos e responde no chat. Não abre Issue e não inventa produto.
 
 Mapa do que o bootstrap aplica (miolo de “aplicar os arquivos”; detalhe e ordem em `bootstrap.md`):
 
