@@ -29,7 +29,7 @@ ledger-flow/
 │       └── user-docs-writer.mdc
 ├── kb-template/                       # esqueleto da KB do projeto
 │   ├── README.md
-│   ├── 00_meta/
+│   ├── 00_meta/                       # bootstrap.md, workflow, mapa, templates
 │   ├── 01_produto/ … 07_decisoes-tecnicas/
 │   ├── releases/
 │   └── optional/08_usabilidade/
@@ -45,13 +45,25 @@ ledger-flow/
 
 ## Como adotar
 
-Até existir o plugin, a adoção é manual:
+A adoção é **bootstrap**, não demanda de produto: não entra no ciclo Backlog → Done. Instruções completas (frases, ordem, regras e caso de referência): [`kb-template/00_meta/bootstrap.md`](kb-template/00_meta/bootstrap.md).
 
-1. Copiar `rules/*.mdc` e os `rules/optional/*.mdc` dos módulos ativos para `.cursor/rules/`.
-2. Copiar `kb-template/00_meta/` para `<kb_path>/00_meta/` (padrão `knowledge/00_meta/`).
-3. Criar os esqueletos `01…07`, `releases/` e `08_usabilidade/` só se ainda não existirem.
-4. Criar `ledger-flow.yml` a partir de `ledger-flow.example.yml`.
-5. Copiar `local/test-credentials.mdc.example` para `.cursor/rules/test-credentials.mdc` e garantir a linha correspondente no `.gitignore`.
+No chat do Cursor, use uma destas frases (`X` = nome do produto; no existente, também pasta ou repositório):
+
+- Projeto novo: `Inicie um novo projeto chamado X utilizando as instruções do ledger flow (https://github.com/vinic-asouza/ledger-flow)`
+- Projeto existente: `Aplique a metodologia do ledger flow (https://github.com/vinic-asouza/ledger-flow) no projeto X`
+
+O agente lê o método, configura Linear e Git conforme o caso, aplica os arquivos e responde no chat. Não abre Issue e não inventa produto.
+
+Mapa do que o bootstrap aplica (miolo de “aplicar os arquivos”; detalhe e ordem em `bootstrap.md`):
+
+| Origem no Ledger Flow | Destino no projeto |
+| --- | --- |
+| `rules/*.mdc` (+ `rules/optional/` dos módulos ativos) | `.cursor/rules/` |
+| `kb-template/00_meta/` (inteiro) | `knowledge/00_meta/` |
+| Esqueletos `01…07`, `releases/`, `optional/08_usabilidade/` | `knowledge/…` (só se ainda não existirem) |
+| `ledger-flow.example.yml` | `ledger-flow.yml` (preencher versão, time e projeto) |
+| `local/test-credentials.mdc.example` | `.cursor/rules/test-credentials.mdc.example` → cópia local `test-credentials.mdc` (no `.gitignore`) |
+| `LICENSE`, `NOTICE` | raiz do projeto (redistribuição do método) |
 
 O projeto fixa a versão em `ledger_flow_version`. A KB do produto (`01…07`, `releases/`) nunca é sobrescrita.
 
@@ -60,8 +72,9 @@ Não copie para o novo projeto: nome, domínio, tenants, stack, regras de negóc
 ## Leitura obrigatória
 
 1. [`kb-template/README.md`](kb-template/README.md) — índice da KB (convenção)
-2. [`kb-template/00_meta/linear-cursor-workflow.md`](kb-template/00_meta/linear-cursor-workflow.md) — fluxo completo
-3. [`kb-template/00_meta/mapa-de-agentes.md`](kb-template/00_meta/mapa-de-agentes.md) — etapa → agente → output
+2. [`kb-template/00_meta/bootstrap.md`](kb-template/00_meta/bootstrap.md) — adoção (bootstrap)
+3. [`kb-template/00_meta/linear-cursor-workflow.md`](kb-template/00_meta/linear-cursor-workflow.md) — fluxo completo
+4. [`kb-template/00_meta/mapa-de-agentes.md`](kb-template/00_meta/mapa-de-agentes.md) — etapa → agente → output
 
 ## Parâmetros (`ledger-flow.yml`)
 

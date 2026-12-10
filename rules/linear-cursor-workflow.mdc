@@ -1,11 +1,22 @@
 ---
-description: "Ledger Flow: Linear é fonte de verdade; execução contínua até Done; chat em silêncio exceto Gate de Emergência e Done. Aplica-se a toda sessão."
+description: "Ledger Flow: Linear é fonte de verdade; execução contínua até Done; chat em silêncio exceto Gate de Emergência e Done. Aplica-se a toda sessão. Reconhece bootstrap de adoção."
 alwaysApply: true
 ---
 
 # Ledger Flow — Workflow (sempre ativo)
 
-Antes de atuar, leia (se existirem): `ledger-flow.yml`; `knowledge/00_meta/linear-cursor-workflow.md`; `knowledge/00_meta/mapa-de-agentes.md`; `knowledge/README.md`. Se o yml definir outro `kb_path` ou `index_name`, leia todo `knowledge/…` como `<kb_path>/…` e todo índice `README.md` de pasta como `<index_name>` (T1).
+Antes de atuar, leia (se existirem): `ledger-flow.yml`; `knowledge/00_meta/linear-cursor-workflow.md`; `knowledge/00_meta/mapa-de-agentes.md`; `knowledge/00_meta/bootstrap.md`; `knowledge/README.md`. Se o yml definir outro `kb_path` ou `index_name`, leia todo `knowledge/…` como `<kb_path>/…` e todo índice `README.md` de pasta como `<index_name>` (T1).
+
+## Bootstrap (adoção — fora do ciclo de Issues)
+
+Se a mensagem do usuário for (ou equivaler a) uma destas frases, **não** inicie o pipeline contínuo. Execute o bootstrap e **responda no chat** com o que criou. Não move status, não abre Issue e não fica em silêncio até Done. Fonte de verdade: `knowledge/00_meta/bootstrap.md` (ou o equivalente em `kb-template/00_meta/bootstrap.md` / repositório do método em https://github.com/vinic-asouza/ledger-flow).
+
+| Caso | Frase |
+| --- | --- |
+| Projeto novo | `Inicie um novo projeto chamado X utilizando as instruções do ledger flow (https://github.com/vinic-asouza/ledger-flow)` |
+| Projeto existente | `Aplique a metodologia do ledger flow (https://github.com/vinic-asouza/ledger-flow) no projeto X` |
+
+`X` é o nome do produto; no existente, também pasta local ou repositório GitHub. Antes de criar qualquer coisa, leia o Ledger Flow nessa URL no commit da versão a pinar em `ledger_flow_version`. Siga as regras, a ordem e a seção “Aplicar os arquivos” de `bootstrap.md`.
 
 ## Fonte de verdade
 

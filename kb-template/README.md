@@ -21,6 +21,7 @@ Se `ledger-flow.yml` definir outro `kb_path` ou `index_name`, todo caminho `know
 
 | Arquivo | Uso |
 | --- | --- |
+| [00_meta/bootstrap.md](00_meta/bootstrap.md) | Adoção (bootstrap) — fora do ciclo Backlog → Done |
 | [00_meta/linear-cursor-workflow.md](00_meta/linear-cursor-workflow.md) | Fonte de verdade do Ledger Flow |
 | [00_meta/mapa-de-agentes.md](00_meta/mapa-de-agentes.md) | Etapa Linear → agente → output |
 | [00_meta/templates/](00_meta/templates/) | Estruturas para colar na Issue / docs permanentes |
