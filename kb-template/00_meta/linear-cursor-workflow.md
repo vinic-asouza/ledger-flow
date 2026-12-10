@@ -8,6 +8,8 @@ tags: [meta, linear, cursor, workflow, agentes, ledger-flow]
 
 # Ledger Flow
 
+A **adoção** do método (criar Linear/Git e copiar regras/KB) é **bootstrap**, fora deste ciclo. Frases e ordem: [`bootstrap.md`](bootstrap.md). O pipeline abaixo só começa quando houver uma Issue.
+
 ## 1. Propósito
 
 Este documento define como os agentes de IA do Cursor devem atuar dentro do fluxo de desenvolvimento integrado com Linear.

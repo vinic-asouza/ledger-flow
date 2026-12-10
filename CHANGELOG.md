@@ -2,6 +2,15 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versionamento: SemVer.
 
+## [Unreleased]
+
+### Adicionado
+- Bootstrap de adoção: duas frases reconhecidas pela regra sempre ativa — projeto novo (`Inicie um novo projeto chamado X…`) e projeto existente (`Aplique a metodologia do ledger flow… no projeto X`). Fonte de verdade em `kb-template/00_meta/bootstrap.md` (ordem Linear/Git, regras comuns, aplicar arquivos, caso Comprice). Fora do ciclo Backlog → Done: o agente executa o bootstrap e responde no chat; não move status, não abre Issue e não fica em silêncio até Done.
+- Pré-voo Linear + Git no bootstrap: gates de MCP Linear, time com os seis status (MCP não cria time/status), Git local, auth GitHub e integração workspace GitHub ↔ Linear; pause e oriente no chat se faltar.
+
+### Alterado
+- README: seção "Como adotar" aponta para `bootstrap.md` e mantém o mapa de arquivos aplicados; pré-requisitos alinhados ao pré-voo.
+
 ## [2.0.0] — 2026-12-04
 
 ### Mudanças incompatíveis

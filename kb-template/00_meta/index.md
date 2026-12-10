@@ -14,6 +14,7 @@ Documentação sobre **como o time e os agentes trabalham** no Ledger Flow — n
 
 | Arquivo | Uso |
 | --- | --- |
+| [[00_meta/bootstrap]] | Adoção (bootstrap): frases e ordem — fora do ciclo Backlog → Done |
 | [[00_meta/linear-cursor-workflow]] | Fonte de verdade do Ledger Flow |
 | [[00_meta/mapa-de-agentes]] | Etapa Linear → agente → output |
 | [[00_meta/templates/]] | Estruturas para colar na Issue / docs permanentes |
@@ -38,6 +39,7 @@ Regra: templates de **demanda** → Linear. Templates de **conhecimento permanen
 
 ## Leitura obrigatória para agentes
 
-1. [`linear-cursor-workflow.md`](linear-cursor-workflow.md)
-2. [`mapa-de-agentes.md`](mapa-de-agentes.md)
-3. MDC do papel em `.cursor/rules/`
+1. [`bootstrap.md`](bootstrap.md) — só nas frases de adoção
+2. [`linear-cursor-workflow.md`](linear-cursor-workflow.md)
+3. [`mapa-de-agentes.md`](mapa-de-agentes.md)
+4. MDC do papel em `.cursor/rules/`
